@@ -4,7 +4,7 @@ Die vorliegende Systemspezifikation beschreibt, was der _THM Study Planner_ leis
 
 Für das Projekt haben wir uns für eine Spezifikation Schablone für agile Entwicklung nach Balzert (siehe: Balzert, 2009 S.497) entschieden, daher entfällt das typische Lasten- und Pflichtenheft.
 
-# 2.Product Backlog
+# 2. Product Backlog
 
 Zu Beginn des Projektes wurden im Laufe einiger Teaminternen Meetings vor Entwicklungsbeginn Ideen gesammelt, welche Anwendungen und Voraussetzungen das Projekt für den Endanwender sowie die Entwickler besitzen soll. Die Grundlage daraus besteht, dass wir als Team sowohl Entwickler als auch Endanwender sind, da wir jede Rolle der Akteure einnehmen können. Diese Ideen wurden in User Stories umgesetzt und als Tabelle dokumentiert. Fortschritte des Projekts werden in sogenannten Sprints definiert. Dafür steht jeder Sprint für einen Zeitraum, in dem User-Storys verarbeitet und implementiert worden sind. Jede User-Story wird in der Tabelle des jeweiligen Sprints aufgelistet und im Anschluss schriftlich ausformuliert.
 
@@ -37,7 +37,7 @@ Zu Beginn des Projektes wurden im Laufe einiger Teaminternen Meetings vor Entwic
 | 25 | Admin | Als Administrator möchte ich neue Kategorien und Unterseiten erstellen können. |
 | 26 | Admin | Als Administrator möchte ich Rollen zuweisen, inklusive Rechteverwaltung. |
 
-# 3.Backlogs 
+# 3. Backlogs 
 
 Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kategorisiert und bewertet. Die Komplexität wird von 1 bis 4 bestimmt, dabei steht die 1 für eine einfache Aufgabenstellung und 3 für eine aufwändige und komplexe Aufgabe. Ähnlich verhält es sich bei der Aufgabenpriorisierung. Die Aufgabenpriorisierung wird aufgeteilt in Priorität 1,2,3,4. Dabei steht die 1 für die niedrigste Priorität und 3 für die höchste. Außerdem werden beide durch Farben markiert, die wie eine Ampel (🟢🟡🟠🔴) zu deuten sind. Somit ist 🔴 die höchste Priorität und Komplexität und 🟢 die niedrigste Priorität und am wenigsten komplexe Aufgabe.
 
@@ -195,7 +195,7 @@ Neben der Umsetzung der Modulübersicht wurde gegen Ende des dritten Sprints die
 
 [Hier Text einfügen]
 
-# 4.Literaturverzeichnis
+# 4. Literaturverzeichnis
  ![](RackMultipart20230303-1-5ta23i_html_ca287e06e7d93dc7.png)
 
 ![](RackMultipart20230303-1-5ta23i_html_1df3aa310407eee0.png)
