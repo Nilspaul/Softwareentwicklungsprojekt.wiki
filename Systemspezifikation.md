@@ -1,4 +1,4 @@
-# Vorwort
+# 1. Vorwort
 
 Die vorliegende Systemspezifikation beschreibt, was der _THM Study Planner_ leisten kann und enthält eine detaillierte, konsistente und nachvollziehbare Beschreibung der Anforderung des Nutzers (Siehe: Siedersleben, 2003 S.11). Für die Systemspezifikation wurden Studenten befragt und in Zusammenarbeit die Anforderungen erstellt, die in User Story für jeden Sprint definiert und ausformuliert werden. Am Anfang jeden Sprints werden zudem Ziele festgelegt und schriftlich niedergelegt. Dieses Dokument bietet somit einen Einblick in den Entwicklungsprozess des Teams für die Applikation _THM Study Planner._
 
