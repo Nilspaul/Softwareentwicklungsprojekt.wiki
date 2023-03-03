@@ -149,9 +149,7 @@ Im dritten Sprint werden einige Hauptfeatures für den _THM Study Planner_ umges
 | 1.5 | Prototyp für Modul-Filterfunktion implementiert (UI) | 2 🟡 | 1 🟢 |
 | 1.6 | Abonnier-Funktion für Module | 3 🟠 | 2 🟡 |
 
-### 3.3.3
-
-## Ausformulierung: User Story
+### 3.3.3 Ausformulierung: User Story
 
 **1.1 Umsetzung des User-Icons und Auslogg-Funktion**
 
