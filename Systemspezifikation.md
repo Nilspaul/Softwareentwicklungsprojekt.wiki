@@ -43,7 +43,7 @@ Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kateg
 
 ![](RackMultipart20230303-1-5ta23i_html_8576aadfbb95ed4e.png)
 
-## # 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
+## 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
 
 ### 3.1.1 Ziel: Layouts
 
