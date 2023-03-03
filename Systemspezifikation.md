@@ -43,7 +43,8 @@ Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kateg
 
 ![](RackMultipart20230303-1-5ta23i_html_8576aadfbb95ed4e.png)
 
-## 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
+## 3.1 Sprint 1: 
+_( 02.01.2023 - 09.01.2023 )_
 
 ### 3.1.1 Ziel: Layouts
 
@@ -80,7 +81,8 @@ Zusätzlich wurde das Layout unserer Hauptseite auch um Navigationselemente erwe
 
 Zum Ende unseres ersten Sprints haben wir einen Prototypen der Hauptseite(Mainpage) aufgesetzt, um die bis dahin gesammelten Ideen und Layoutkonzepte umzusetzen. Dieses beinhaltet jedoch noch nicht die Erweiterung um die Navigationselemente. Da dies nicht vollständig beendet wurde, wurde dieser Punkt auf einen weiteren Sprint verlegt.
 
-## 3.2 Sprint 2: _( 09.01.2023 - 16.01.2023 )_
+## 3.2 Sprint 2: 
+_( 09.01.2023 - 16.01.2023 )_
 
 ### 3.2.1 Ziel: Login und Registrierung
 
@@ -129,7 +131,8 @@ Hier wurde aus dem noch nicht funktionierenden Registrierungssystem ein vollfunk
 
 Zum Ende des zweiten Sprints wurden noch weitere Anpassungen der Mainpage in Bezug auf die Layoutvorlagen vorgenommen. Vor Allem Farb Gestalterisch hatte dies große optische Auswirkungen auf unsere Software, da wir nun unsere Farben (Kennzeichnungsfarben der THM) mit in die Software implementiert haben.
 
-## 3.3 Sprint 3: _( 16.01.2023 - 23.01.2023 )_
+## 3.3 Sprint 3:
+ _( 16.01.2023 - 23.01.2023 )_
 
 ### 3.3.1 Ziel: Hauptfeatures I
 
@@ -174,7 +177,8 @@ Der Prototyp zum Filtern von Modulen soll implementiert werden. Dadurch werden d
 
 Neben der Umsetzung der Modulübersicht wurde gegen Ende des dritten Sprints die Möglichkeit implementiert, Module abonnieren zu können. Dadurch können die Studierenden Module folgen und Themengebiete dadurch kategorisieren. In den abonnierten Modulen befindet sich der Lerninhalt für das Modul.
 
-## 3.4 Sprint 4 _( 23.01.2023 - 30.01.2023 )_
+## 3.4 Sprint 4 
+_( 23.01.2023 - 30.01.2023 )_
 
 ### 3.4.1 Ziel: Hauptfeatures II
 
