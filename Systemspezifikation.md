@@ -37,7 +37,7 @@ Zu Beginn des Projektes wurden im Laufe einiger Teaminternen Meetings vor Entwic
 | 25 | Admin | Als Administrator möchte ich neue Kategorien und Unterseiten erstellen können. |
 | 26 | Admin | Als Administrator möchte ich Rollen zuweisen, inklusive Rechteverwaltung. |
 
-# 3.Backlogs während der Entwicklung
+# 3.Backlogs 
 
 Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kategorisiert und bewertet. Die Komplexität wird von 1 bis 4 bestimmt, dabei steht die 1 für eine einfache Aufgabenstellung und 3 für eine aufwändige und komplexe Aufgabe. Ähnlich verhält es sich bei der Aufgabenpriorisierung. Die Aufgabenpriorisierung wird aufgeteilt in Priorität 1,2,3,4. Dabei steht die 1 für die niedrigste Priorität und 3 für die höchste. Außerdem werden beide durch Farben markiert, die wie eine Ampel (🟢🟡🟠🔴) zu deuten sind. Somit ist 🔴 die höchste Priorität und Komplexität und 🟢 die niedrigste Priorität und am wenigsten komplexe Aufgabe.
 
@@ -49,7 +49,7 @@ Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kateg
 
 Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptseite und den Login Bereich zu sammeln und daraus Prototypen der dafür vorgesehenen GUI Elemente zu erstellen. Außerdem haben wir damit begonnen, ein Datenbanksystem an unsere Software anzubinden.
 
-### Sprint 1: User Story
+### 3.1.2 Sprint 1: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptse
 | 1.5 | Layout Erweiterung der Hauptseite um Navigationselemente | 1 🟢 | 2 🟡 |
 | 1.6 | Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassung vorhanden) | 2 🟡 | 4 🔴 |
 
-## 3.1.3 Ausformulierung: User Story
+### 3.1.3 Ausformulierung: User Story
 **1.1 Erste Layout Entwürfe der Hauptseite**
 
 Zu Beginn haben wir uns als Team verschiedene Gedanken darüber gemacht, wie unsere Hauptseite sowohl optisch als auch funktional aufgebaut werden soll. Diese wurden in der Gruppe ausführlich besprochen und diskutiert, um alle Ideen zu einer zu verbinden.
@@ -82,11 +82,11 @@ Zum Ende unseres ersten Sprints haben wir einen Prototypen der Hauptseite(Mainpa
 
 ## 3.2 Sprint 2: _( 09.01.2023 - 16.01.2023 )_
 
-## 3.2.1 Ziel: Login und Registrierung
+### 3.2.1 Ziel: Login und Registrierung
 
 Das Ziel und damit auch der Fokus des zweiten Sprints bestand darin, weiter an unseren aufgesetzten Prototypen zu arbeiten und somit mit der Umsetzung der Layout-Ideen aus dem vorherigen Sprint fortzufahren. Dies beinhaltet sowohl die Optik, als auch teils funktionäre Inhalte. Außerdem war das Ziel, den Registrierungs- und Login Prozess zu implementieren.
 
-## 3.2.2 Sprint 2: User Story
+### 3.2.2 Sprint 2: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ Das Ziel und damit auch der Fokus des zweiten Sprints bestand darin, weiter an u
 | 1.7 | Funktionalität Registrierung implementieren | 3 🟠 | 4 🔴 |
 | 1.8 | Anpassung des Main Page-Prototypen in Bezug auf die Layoutvorlagen | 1 🟢 | 1 🟢 |
 
-## 3.2.3 Ausformulierung: User Story
+### 3.2.3 Ausformulierung: User Story
 
 **1.1 Erster Prototyp des Login Bereichs ohne große Funktionalität**
 
@@ -109,11 +109,11 @@ In diesem Punkt wurde ein erster Prototyp des Login Bereich erstellt. Dieser wur
 
 Nach der Umsetzung des Login-Layouts wurde dieser im Anschluss noch erweitert und genauer umgesetzt. Dies beinhaltet sowohl die Optik als auch den Inhalt.
 
-**1.3**** Funktionalität für Login implementieren**
+**1.3 Funktionalität für Login implementieren**
 
 Nach der Anpassung haben wir uns um die gesamte Logik für die Nutzer Eingabeüberprüfung gekümmert und um die Weiterleitung des Users auf die Mainpage nach erfolgreichem Login.
 
-**1.4**** Erster Prototyp der Registrierung**
+**1.4 Erster Prototyp der Registrierung**
 
 Hier wurde ein erster Prototyp für die Registrierung erstellt. Dieser basiert auf die vorherigen Registrierung Layouts des Teams.
 
@@ -129,29 +129,13 @@ Hier wurde aus dem noch nicht funktionierenden Registrierungssystem ein vollfunk
 
 Zum Ende des zweiten Sprints wurden noch weitere Anpassungen der Mainpage in Bezug auf die Layoutvorlagen vorgenommen. Vor Allem Farb Gestalterisch hatte dies große optische Auswirkungen auf unsere Software, da wir nun unsere Farben (Kennzeichnungsfarben der THM) mit in die Software implementiert haben.
 
-## 3.3
+## 3.3 Sprint 3: _( 16.01.2023 - 23.01.2023 )_
 
-## Sprint
-
-## 3:
-
-## _( 16.01.2023 - 23.01.2023 )_
-
-## 3.3.1
-
-## Ziel: Hauptfeatures I
+### 3.3.1 Ziel: Hauptfeatures I
 
 Im dritten Sprint werden einige Hauptfeatures für den _THM Study Planner_ umgesetzt. Die Umsetzung des Einstellung-Dialogs, der Auslogg-Funktion und die Umsetzung der Modulübersicht sollen realisiert werden. Der erste Entwurf für den To-Do-Dialog wird verwirklicht. Der Nutzer soll sich zudem durch das Klicken von einem Auslogg-Button vom _THM Study Planner_ abmelden können. Module sollen eine Abonnier-Funktion erhalten.
 
-## 3.3.2
-
-## Sprint
-
-## 3
-
-## : User Story
-
-🟢🟡🟠🔴 [Temporär zum kopieren]
+### 3.3.2 Sprint 3: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -162,7 +146,7 @@ Im dritten Sprint werden einige Hauptfeatures für den _THM Study Planner_ umges
 | 1.5 | Prototyp für Modul-Filterfunktion implementiert (UI) | 2 🟡 | 1 🟢 |
 | 1.6 | Abonnier-Funktion für Module | 3 🟠 | 2 🟡 |
 
-## 3.3.3
+### 3.3.3
 
 ## Ausformulierung: User Story
 
@@ -190,29 +174,13 @@ Der Prototyp zum Filtern von Modulen soll implementiert werden. Dadurch werden d
 
 Neben der Umsetzung der Modulübersicht wurde gegen Ende des dritten Sprints die Möglichkeit implementiert, Module abonnieren zu können. Dadurch können die Studierenden Module folgen und Themengebiete dadurch kategorisieren. In den abonnierten Modulen befindet sich der Lerninhalt für das Modul.
 
-## 3.4
+## 3.4 Sprint 4 _( 23.01.2023 - 30.01.2023 )_
 
-## Sprint
-
-## 4
-
-## _( 23.01.2023 - 30.01.2023 )_
-
-## 3.4.1
-
-## Ziel: Hauptfeatures II
+### 3.4.1 Ziel: Hauptfeatures II
 
 [Hier Text einfügen]
 
-## 3.4.2
-
-## Sprint
-
-## 4
-
-## : User Story
-
-🟢🟡🟠🔴 [Temporär zum kopieren]
+### 3.4.2 Sprint 4: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -223,60 +191,11 @@ Neben der Umsetzung der Modulübersicht wurde gegen Ende des dritten Sprints die
 | 1.5 | Implementierung weiterer Modulinhalte | 1 🟢 | 1 🟢 |
 | 1.6 | Filterfunktion Funktionalität hinzugefügt | 3 🟠 | 2 🟡 |
 
-## 3.4.3
-
-## Ausformulierung: User Story
+### 3.4.3 Ausformulierung: User Story
 
 [Hier Text einfügen]
 
-## 3.5
-
-## Sprint
-
-## 5
-
-## _( Hier Einfügen )_
-
-## 3.5.1
-
-## Ziel: [Hier Einfügen]
-
-[Hier Text einfügen]
-
-## 3.5.2
-
-## Sprint
-
-## 5
-
-## : User Story
-
-🟢🟡🟠🔴 [Temporär zum kopieren]
-
-| Nr | User Story | Komplexität | Priorität |
-| --- | --- | --- | --- |
-| 1.1 |
- | 1 🟢 | 4 🔴 |
-| 1.2 |
- | 1 🟢 | 3 🟠 |
-| 1.3 |
- | 1 🟢 | 4 🔴 |
-| 1.4 |
- | 1 🟢 | 3 🟠 |
-| 1.5 |
- | 2 🟡 | 2 🟡 |
-| 1.6 |
- | 2 🟡 | 2 🟡 |
-
-## 3.5.3
-
-## Ausformulierung: User Story
-
-[Hier Text einfügen]
-
-## 4.
-
-## Literaturverzeichnis
+## 4.Literaturverzeichnis
  ![](RackMultipart20230303-1-5ta23i_html_ca287e06e7d93dc7.png)
 
 ![](RackMultipart20230303-1-5ta23i_html_1df3aa310407eee0.png)
