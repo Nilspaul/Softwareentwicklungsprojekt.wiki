@@ -1,57 +1,10 @@
-## Inhaltsverzeichnis
-
-1. Vorwort **S.10**
-
-1. Product Backlog **S.10**
-
-1. Sprint Backlogs **S.10**
-
-  1. _1.Sprint_(30.01.2023 bis 05.02.2023) **S.10**
-    1. _Ziel:_ [Hier Einfügen] **S.10**
-    2. _Sprint 1:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-  2. _2.Sprint_ (06.02.2023 bis 12.02.2023) **S.10**
-    1. _Ziel:_[Hier Einfügen] **S.10**
-    2. _Sprint 2:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-  3. 3.Sprint (13.02.2023 bis 19.02.2023) **S.10**
-    1. _Ziel:_ [Hier Einfügen] **S.10**
-    2. _Sprint 3:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-  4. _4.Sprint_ (20.02.2023 bis 26.02.2023) **S.10**
-    1. _Ziel:_ [Hier Einfügen] **S.10**
-    2. _Sprint 4:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-  5. _5.Sprint_ ([Hier Einfügen]) **S.10**
-    1. _Ziel:_[Hier Einfügen] **S.10**
-    2. _Sprint 5:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-  6. _6.Sprint_ ([Hier Einfügen]) **S.10**
-    1. _Ziel:_ [Hier Einfügen] **S.10**
-    2. _Sprint:_ User Story **S.10**
-    3. _Ausformulierung:_ User Story **S.10**
-
-1. Literaturverzeichnis
-
-## 1.
-
-## Vorwort
+# Vorwort
 
 Die vorliegende Systemspezifikation beschreibt, was der _THM Study Planner_ leisten kann und enthält eine detaillierte, konsistente und nachvollziehbare Beschreibung der Anforderung des Nutzers (Siehe: Siedersleben, 2003 S.11). Für die Systemspezifikation wurden Studenten befragt und in Zusammenarbeit die Anforderungen erstellt, die in User Story für jeden Sprint definiert und ausformuliert werden. Am Anfang jeden Sprints werden zudem Ziele festgelegt und schriftlich niedergelegt. Dieses Dokument bietet somit einen Einblick in den Entwicklungsprozess des Teams für die Applikation _THM Study Planner._
 
-Für das Projekt haben wir uns für eine Spezifikation Schablone für agile Entwicklung nach Balzert (siehe: Balzert, 2009 S.497) entschieden, daher entfällt das typische Lasten- und
+Für das Projekt haben wir uns für eine Spezifikation Schablone für agile Entwicklung nach Balzert (siehe: Balzert, 2009 S.497) entschieden, daher entfällt das typische Lasten- und Pflichtenheft.
 
-Pflichtenheft.
-
-#
-## 2.
-
-## Product Backlog
+# 2.Product Backlog
 
 Zu Beginn des Projektes wurden im Laufe einiger Teaminternen Meetings vor Entwicklungsbeginn Ideen gesammelt, welche Anwendungen und Voraussetzungen das Projekt für den Endanwender sowie die Entwickler besitzen soll. Die Grundlage daraus besteht, dass wir als Team sowohl Entwickler als auch Endanwender sind, da wir jede Rolle der Akteure einnehmen können. Diese Ideen wurden in User Stories umgesetzt und als Tabelle dokumentiert. Fortschritte des Projekts werden in sogenannten Sprints definiert. Dafür steht jeder Sprint für einen Zeitraum, in dem User-Storys verarbeitet und implementiert worden sind. Jede User-Story wird in der Tabelle des jeweiligen Sprints aufgelistet und im Anschluss schriftlich ausformuliert.
 
@@ -84,36 +37,19 @@ Zu Beginn des Projektes wurden im Laufe einiger Teaminternen Meetings vor Entwic
 | 25 | Admin | Als Administrator möchte ich neue Kategorien und Unterseiten erstellen können. |
 | 26 | Admin | Als Administrator möchte ich Rollen zuweisen, inklusive Rechteverwaltung. |
 
-#
-## 3.
-
-## Backlogs während der Entwicklung
+# 3.Backlogs während der Entwicklung
 
 Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kategorisiert und bewertet. Die Komplexität wird von 1 bis 4 bestimmt, dabei steht die 1 für eine einfache Aufgabenstellung und 3 für eine aufwändige und komplexe Aufgabe. Ähnlich verhält es sich bei der Aufgabenpriorisierung. Die Aufgabenpriorisierung wird aufgeteilt in Priorität 1,2,3,4. Dabei steht die 1 für die niedrigste Priorität und 3 für die höchste. Außerdem werden beide durch Farben markiert, die wie eine Ampel (🟢🟡🟠🔴) zu deuten sind. Somit ist 🔴 die höchste Priorität und Komplexität und 🟢 die niedrigste Priorität und am wenigsten komplexe Aufgabe.
 
 ![](RackMultipart20230303-1-5ta23i_html_8576aadfbb95ed4e.png)
 
-## 3.1
+# 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
 
-## Sprint
-
-## 1:
-
-## _( 02.01.2023 - 09.01.2023 )_
-
-## 3.1.1
-
-## Ziel: Layouts
+## 3.1.1 Ziel: Layouts
 
 Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptseite und den Login Bereich zu sammeln und daraus Prototypen der dafür vorgesehenen GUI Elemente zu erstellen. Außerdem haben wir damit begonnen, ein Datenbanksystem an unsere Software anzubinden.
 
-## 3.1.2
-
-## Sprint
-
-## 1
-
-## : User Story
+## 3.1.2 Sprint 1: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -124,37 +60,27 @@ Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptse
 | 1.5 | Layout Erweiterung der Hauptseite um Navigationselemente | 1 🟢 | 2 🟡 |
 | 1.6 | Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassung vorhanden) | 2 🟡 | 4 🔴 |
 
-## 3.1.3
-
-## Ausformulierung: User Story
-
-**1.1 Erste Layout Entwürfe der Hauptseite**
+## 3.1.3 Ausformulierung: User Story
+### 1.1 Erste Layout Entwürfe der Hauptseite
 
 Zu Beginn haben wir uns als Team verschiedene Gedanken darüber gemacht, wie unsere Hauptseite sowohl optisch als auch funktional aufgebaut werden soll. Diese wurden in der Gruppe ausführlich besprochen und diskutiert, um alle Ideen zu einer zu verbinden.
 
-**1.2 & 1.3 Erste Layout Entwürfe des Login Bereich & Registrierung**
+### 1.2 & 1.3 Erste Layout Entwürfe des Login Bereich & Registrierung
  Nach Erstellung der Layouts der Hauptseite haben wir uns entschieden, dasselbe für unseren geplanten Login Bereich zu tun. Dort haben wir ebenso Ideen gesammelt, wie der Loginbereich für uns aussehen muss und verschiedene Entwürfe miteinander diskutiert werden. Dies geschah außerdem auch für die Registrierung, in der wir festgelegt haben, welche Informationen für die Registrierung notwendig sind und wie das Registrierungsformular aussehen soll.
 
-**1.4 Entwürfe für Einstellungsdialog**
+### 1.4 Entwürfe für Einstellungsdialog
 
 Darauffolgend haben wir Ideen gesammelt, um einen Entwurf zum Einstellungsdialog unserer Applikation erstellen zu können. Dieser beinhaltete sowohl die Funktionen, die wir in Zukunft zur Verfügung stellen wollen, als auch die Optik, die entsprechend zum Gesamtbild passen sollte.
 
-**1.5 Layout Erweiterung der Hauptseite um Navigationselemente**
+### 1.5 Layout Erweiterung der Hauptseite um Navigationselemente
 
 Zusätzlich wurde das Layout unserer Hauptseite auch um Navigationselemente erweitert, in denen die Ideen des Teams zusammengefasst und somit Entwürfe für die Navigation der Hauptseite entstanden sind.
 
-**1.6**** Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassung
- vorhanden)**
+### 1.6 Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassungvorhanden)
 
 Zum Ende unseres ersten Sprints haben wir einen Prototypen der Hauptseite(Mainpage) aufgesetzt, um die bis dahin gesammelten Ideen und Layoutkonzepte umzusetzen. Dieses beinhaltet jedoch noch nicht die Erweiterung um die Navigationselemente. Da dies nicht vollständig beendet wurde, wurde dieser Punkt auf einen weiteren Sprint verlegt.
 
-## 3.2
-
-## Sprint
-
-## 2:
-
-## _( 09.01.2023 - 16.01.2023 )_
+## 3.2 Sprint 2: _( 09.01.2023 - 16.01.2023 )_
 
 ## 3.2.1
 
