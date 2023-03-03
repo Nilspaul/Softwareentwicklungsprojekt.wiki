@@ -43,13 +43,13 @@ Unsere User-Stories werden nach den Kriterien, Komplexität und Priorität kateg
 
 ![](RackMultipart20230303-1-5ta23i_html_8576aadfbb95ed4e.png)
 
-# 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
+## # 3.1 Sprint 1: _( 02.01.2023 - 09.01.2023 )_
 
-## 3.1.1 Ziel: Layouts
+### 3.1.1 Ziel: Layouts
 
 Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptseite und den Login Bereich zu sammeln und daraus Prototypen der dafür vorgesehenen GUI Elemente zu erstellen. Außerdem haben wir damit begonnen, ein Datenbanksystem an unsere Software anzubinden.
 
-## 3.1.2 Sprint 1: User Story
+### Sprint 1: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -61,40 +61,32 @@ Der Fokus des ersten Sprints lag insbesondere darauf, Entwürfe für die Hauptse
 | 1.6 | Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassung vorhanden) | 2 🟡 | 4 🔴 |
 
 ## 3.1.3 Ausformulierung: User Story
-### 1.1 Erste Layout Entwürfe der Hauptseite
+**1.1 Erste Layout Entwürfe der Hauptseite**
 
 Zu Beginn haben wir uns als Team verschiedene Gedanken darüber gemacht, wie unsere Hauptseite sowohl optisch als auch funktional aufgebaut werden soll. Diese wurden in der Gruppe ausführlich besprochen und diskutiert, um alle Ideen zu einer zu verbinden.
 
-### 1.2 & 1.3 Erste Layout Entwürfe des Login Bereich & Registrierung
+**1.2 & 1.3 Erste Layout Entwürfe des Login Bereich & Registrierung**
  Nach Erstellung der Layouts der Hauptseite haben wir uns entschieden, dasselbe für unseren geplanten Login Bereich zu tun. Dort haben wir ebenso Ideen gesammelt, wie der Loginbereich für uns aussehen muss und verschiedene Entwürfe miteinander diskutiert werden. Dies geschah außerdem auch für die Registrierung, in der wir festgelegt haben, welche Informationen für die Registrierung notwendig sind und wie das Registrierungsformular aussehen soll.
 
-### 1.4 Entwürfe für Einstellungsdialog
+**1.4 Entwürfe für Einstellungsdialog**
 
 Darauffolgend haben wir Ideen gesammelt, um einen Entwurf zum Einstellungsdialog unserer Applikation erstellen zu können. Dieser beinhaltete sowohl die Funktionen, die wir in Zukunft zur Verfügung stellen wollen, als auch die Optik, die entsprechend zum Gesamtbild passen sollte.
 
-### 1.5 Layout Erweiterung der Hauptseite um Navigationselemente
+**1.5 Layout Erweiterung der Hauptseite um Navigationselemente**
 
 Zusätzlich wurde das Layout unserer Hauptseite auch um Navigationselemente erweitert, in denen die Ideen des Teams zusammengefasst und somit Entwürfe für die Navigation der Hauptseite entstanden sind.
 
-### 1.6 Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassungvorhanden)
+**1.6 Erstes Aufsetzen des Prototyps der Mainpage (keine Layoutanpassungvorhanden)**
 
 Zum Ende unseres ersten Sprints haben wir einen Prototypen der Hauptseite(Mainpage) aufgesetzt, um die bis dahin gesammelten Ideen und Layoutkonzepte umzusetzen. Dieses beinhaltet jedoch noch nicht die Erweiterung um die Navigationselemente. Da dies nicht vollständig beendet wurde, wurde dieser Punkt auf einen weiteren Sprint verlegt.
 
 ## 3.2 Sprint 2: _( 09.01.2023 - 16.01.2023 )_
 
-## 3.2.1
-
-## Ziel: Login und Registrierung
+## 3.2.1 Ziel: Login und Registrierung
 
 Das Ziel und damit auch der Fokus des zweiten Sprints bestand darin, weiter an unseren aufgesetzten Prototypen zu arbeiten und somit mit der Umsetzung der Layout-Ideen aus dem vorherigen Sprint fortzufahren. Dies beinhaltet sowohl die Optik, als auch teils funktionäre Inhalte. Außerdem war das Ziel, den Registrierungs- und Login Prozess zu implementieren.
 
-## 3.2.2
-
-## Sprint
-
-## 2
-
-## : User Story
+## 3.2.2 Sprint 2: User Story
 
 | Nr | User Story | Komplexität | Priorität |
 | --- | --- | --- | --- |
@@ -107,9 +99,7 @@ Das Ziel und damit auch der Fokus des zweiten Sprints bestand darin, weiter an u
 | 1.7 | Funktionalität Registrierung implementieren | 3 🟠 | 4 🔴 |
 | 1.8 | Anpassung des Main Page-Prototypen in Bezug auf die Layoutvorlagen | 1 🟢 | 1 🟢 |
 
-## 3.2.3
-
-## Ausformulierung: User Story
+## 3.2.3 Ausformulierung: User Story
 
 **1.1 Erster Prototyp des Login Bereichs ohne große Funktionalität**
 
